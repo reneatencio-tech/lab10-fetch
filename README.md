@@ -215,4 +215,4 @@ El laboratorio se encuentra publicado mediante GitHub Pages.
 
 - [Ver tarea individual - Publicaciones del usuario 1](https://reneatencio-tech.github.io/lab10-fetch/tarea/)
 
-- [Ver código fuente del repositorio](https://github.com/reneatencio-tech/lab10-fetch)
+- [Ver código fuente del repositorio](https://github.com/reneatencio-tech/lab10-fetch/tree/main)
