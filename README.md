@@ -205,3 +205,14 @@ con servicios externos.
 ---
 
 Desarrollado por René Percy Atencio Oliva - TECSUP 2026.
+
+
+## Demostración en vivo
+
+El laboratorio se encuentra publicado mediante GitHub Pages.
+
+- [Ver laboratorio 10 - Parte guiada](https://reneatencio-tech.github.io/lab10-fetch/)
+
+- [Ver tarea individual - Publicaciones del usuario 1](https://reneatencio-tech.github.io/lab10-fetch/tarea/)
+
+- [Ver código fuente del repositorio](https://github.com/reneatencio-tech/lab10-fetch)
